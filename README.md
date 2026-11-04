@@ -11,7 +11,7 @@
   <br/>
 
   <!-- Buttons -->
-  <a href="https://diddenbludden.github.io/" target="_blank">
+  <a href="https://cool67games.men/#/u/elon" target="_blank">
     <img src="https://img.shields.io/badge/SITE-5b2cff?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
